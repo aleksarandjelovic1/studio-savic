@@ -82,7 +82,9 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
           )
         )}
 
-        <span>{isLoading && loadingText ? loadingText : children}</span>
+        <span className="font-semibold">
+          {isLoading && loadingText ? loadingText : children}
+        </span>
 
         {!isLoading && rightIcon && (
           <span

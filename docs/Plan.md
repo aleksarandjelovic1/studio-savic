@@ -61,10 +61,10 @@ Tim čine dva člana sa jasno odvojenim domenima odgovornosti kako bi se izbegli
 
 - **Cilj:** Postaviti čistu Next.js arhitekturu, povezati Supabase, Vercel i GitHub Actions.
 - **Zadaci `@clan1`:**
-  - [ ] Kreiranje Supabase projekta i podešavanje Google OAuth providera.
-  - [ ] Pisanje SQL migracija prema `docs/DB.md` (ekstenzije `pgcrypto`, `pg_trgm`, `unaccent`, svih 9 tabela, triggeri `handle_new_user`, `guard_profile_update`, `recalculate_product_rating`, funkcija `search_products` i sve RLS polise).
-  - [ ] Generisanje `src/types/database.ts` i konfiguracija `src/lib/supabase/{client,server,admin}.ts`.
-  - [ ] Konfiguracija `.github/workflows/ci.yml` i povezivanje repozitorijuma sa Vercel-om.
+  - [x] Kreiranje Supabase projekta i podešavanje Google OAuth providera.
+  - [x] Pisanje SQL migracija prema `docs/DB.md` (ekstenzije `pgcrypto`, `pg_trgm`, `unaccent`, svih 9 tabela, triggeri `handle_new_user`, `guard_profile_update`, `recalculate_product_rating`, funkcija `search_products` i sve RLS polise).
+  - [x] Generisanje `src/types/database.ts` i konfiguracija `src/lib/supabase/{client,server,admin}.ts`.
+  - [x] Konfiguracija `.github/workflows/ci.yml` i povezivanje repozitorijuma sa Vercel-om.
 - **Zadaci `@clan2`:**
   - [x] Inicijalizacija Next.js (App Router, TypeScript `strict: true`) i Tailwind CSS v4.
   - [x] Definisanje svih CSS tokena boja i tipografije (`Bricolage_Grotesque` i `Geist` sa `latin-ext`) u `src/app/globals.css` i `src/app/layout.tsx`.
