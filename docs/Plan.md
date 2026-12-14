@@ -66,10 +66,10 @@ Tim čine dva člana sa jasno odvojenim domenima odgovornosti kako bi se izbegli
   - [ ] Generisanje `src/types/database.ts` i konfiguracija `src/lib/supabase/{client,server,admin}.ts`.
   - [ ] Konfiguracija `.github/workflows/ci.yml` i povezivanje repozitorijuma sa Vercel-om.
 - **Zadaci `@clan2`:**
-  - [ ] Inicijalizacija Next.js (App Router, TypeScript `strict: true`) i Tailwind CSS v4.
-  - [ ] Definisanje svih CSS tokena boja i tipografije (`Bricolage_Grotesque` i `Geist` sa `latin-ext`) u `src/app/globals.css` i `src/app/layout.tsx`.
-  - [ ] Kreiranje statičnog sadržaja u `src/lib/content/services.ts` (5 usluga) i `src/lib/content/salon.ts` (podaci o brendu **Savić Studio**, `@savicstudio` linkovi, app store linkovi).
-  - [ ] Izrada osnovnih UI komponenti u `src/components/ui/` (`Button`, `Input`, `Select`, `Badge`, `Card`, `Modal`, `Drawer`, `Toast`, `Skeleton`).
+  - [x] Inicijalizacija Next.js (App Router, TypeScript `strict: true`) i Tailwind CSS v4.
+  - [x] Definisanje svih CSS tokena boja i tipografije (`Bricolage_Grotesque` i `Geist` sa `latin-ext`) u `src/app/globals.css` i `src/app/layout.tsx`.
+  - [x] Kreiranje statičnog sadržaja u `src/lib/content/services.ts` (5 usluga) i `src/lib/content/salon.ts` (podaci o brendu **Savić Studio**, `@savicstudio` linkovi, app store linkovi).
+  - [x] Izrada osnovnih UI komponenti u `src/components/ui/` (`Button`, `Input`, `Select`, `Badge`, `Card`, `Modal`, `Drawer`, `Toast`, `Skeleton`).
 
 ### Faza 2: Landing page, katalog proizvoda, Auth i RBAC
 
