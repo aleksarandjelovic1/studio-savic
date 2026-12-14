@@ -75,10 +75,10 @@ Tim čine dva člana sa jasno odvojenim domenima odgovornosti kako bi se izbegli
 
 - **Cilj:** Kompletirati javni deo sajta, pretragu/filtriranje, stranicu proizvoda i prijavu korisnika.
 - **Zadaci `@clan1`:**
-  - [ ] Implementacija `src/proxy.ts` i server guard funkcija (`requireUser`, `requireRole`).
-  - [ ] Izrada stranica za autentifikaciju (`/prijava`, `/registracija`, `/auth/callback`) sa podrškom za Email/Password i Google OAuth.
-  - [ ] Izrada data sloja (`src/lib/data/{products,reviews}.ts`) i API ruta `/api/products/search`, `/api/wishlist`, `/api/reviews`.
-  - [ ] Pisanje i pokretanje seed skripte (`scripts/seed.ts`) za 5 testnih korisnika, 3 kategorije, 6 proizvoda sa Upsell/Cross-sell vezama i 4 kupona.
+  - [x] Implementacija `src/proxy.ts` i server guard funkcija (`requireUser`, `requireRole`).
+  - [x] Izrada stranica za autentifikaciju (`/prijava`, `/registracija`, `/auth/callback`) sa podrškom za Email/Password i Google OAuth.
+  - [x] Izrada data sloja (`src/lib/data/{products,reviews}.ts`) i API ruta `/api/products/search`, `/api/wishlist`, `/api/reviews`.
+  - [x] Pisanje i pokretanje seed skripte (`scripts/seed.ts`) za 5 testnih korisnika, 3 kategorije, 6 proizvoda sa Upsell/Cross-sell vezama i 4 kupona.
 - **Zadaci `@clan2`:**
   - [ ] Izrada svih 8 sekcija Landing page-a (`/`) tačnim redosledom iz `PRD.md` (`Navbar` + `MobileMenu`, `Hero`, `WorkGallery`, `PricingGrid`, `NewsletterBanner`, `AboutSection`, `AppPromoSection`, `Footer`).
   - [ ] Izrada kataloga (`/proizvodi` i `/kategorija/[slug]`) sa `SearchBar` komponentom (debounce ~250 ms, pretraga bez dijakritika) i `FilterSidebar` komponentom (URL sinhronizacija + mobilni drawer).

@@ -391,3 +391,26 @@ CREATE POLICY "newsletter_admin_select" ON public.newsletter_subscribers FOR SEL
   USING (public.current_user_role() = 'admin');
 CREATE POLICY "newsletter_admin_delete" ON public.newsletter_subscribers FOR DELETE
   USING (public.current_user_role() = 'admin');
+
+CREATE OR REPLACE FUNCTION public.guard_profile_update()
+RETURNS trigger
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public
+AS $$
+DECLARE
+  caller_role public.user_role;
+BEGIN
+  IF NEW.role IS DISTINCT FROM OLD.role THEN
+    IF auth.uid() IS NULL THEN
+      RETURN NEW;
+    END IF;
+
+    SELECT role INTO caller_role FROM public.profiles WHERE id = auth.uid();
+    IF caller_role IS DISTINCT FROM 'admin' THEN
+      RAISE EXCEPTION 'Samo administrator može menjati ulogu korisnika.';
+    END IF;
+  END IF;
+  RETURN NEW;
+END;
+$$;
