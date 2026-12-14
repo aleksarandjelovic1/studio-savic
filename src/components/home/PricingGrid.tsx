@@ -51,8 +51,8 @@ function ServiceCard({
       <div
         className={
           featured
-            ? "absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-6 sm:p-7"
-            : "absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4 sm:p-5"
+            ? "absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-6"
+            : "absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4"
         }
       >
         <div className="flex flex-col">

@@ -1,7 +1,9 @@
 import { Hero } from "@/components/home/Hero";
-import { NewsletterBanner } from "@/components/home/NewsletterBanner";
-import { PricingGrid } from "@/components/home/PricingGrid";
 import { WorkGallery } from "@/components/home/WorkGallery";
+import { PricingGrid } from "@/components/home/PricingGrid";
+import { NewsletterBanner } from "@/components/home/NewsletterBanner";
+import { AboutSection } from "@/components/home/AboutSection";
+import { AppPromoSection } from "@/components/home/AppPromoSection";
 
 export default function HomePage() {
   return (
@@ -10,6 +12,8 @@ export default function HomePage() {
       <WorkGallery />
       <PricingGrid />
       <NewsletterBanner />
+      <AboutSection />
+      <AppPromoSection />
     </>
   );
 }

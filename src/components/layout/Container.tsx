@@ -23,7 +23,7 @@ export function Container({
 }: ContainerProps) {
   return (
     <Component
-      className={cn("mx-auto w-full sm:px-6", sizeClasses[size], className)}
+      className={cn("mx-auto w-full", sizeClasses[size], className)}
       {...props}
     >
       {children}

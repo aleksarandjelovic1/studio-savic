@@ -16,7 +16,7 @@ export function TestimonialCard({
 }: TestimonialCardProps) {
   return (
     <figure
-      className={cn("flex flex-col border-y border-border/20 py-5", className)}
+      className={cn("flex flex-col border-y border-border/20 py-5 text-[20px]")}
     >
       <div className="relative pl-3">
         {/* Levi navodnik stoji tačno na levoj ivici gornjeg i donjeg bordera */}
@@ -28,7 +28,12 @@ export function TestimonialCard({
         </span>
 
         {/* Glavni tekst recenzije u Bricolage Grotesque */}
-        <blockquote className="font-display text-[20px] font-normal leading-[1.35] text-foreground">
+        <blockquote
+          className={cn(
+            "font-display text-[20px] font-medium leading-[1.35] text-foreground mb-[24px]",
+            className,
+          )}
+        >
           {quote.trim()}&rdquo;
         </blockquote>
 

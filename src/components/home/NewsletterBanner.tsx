@@ -198,7 +198,7 @@ export function NewsletterBanner() {
                       width={24}
                       height={24}
                       alt="Scissors"
-                    ></Image>
+                    />
                   }
                   onClick={handleOpenModal}
                 >
