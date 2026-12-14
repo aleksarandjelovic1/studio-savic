@@ -2,7 +2,8 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { Scissors, Instagram, ShoppingBag } from "lucide-react";
+import Image from "next/image";
+import { Scissors, ShoppingBag } from "lucide-react";
 import { Drawer, Button } from "@/components/ui";
 import { SALON_INFO } from "@/lib/content/salon";
 
@@ -68,7 +69,14 @@ export function MobileMenu({ open, onClose, navItems }: MobileMenuProps) {
             onClick={onClose}
             className="inline-flex items-center justify-center gap-2 rounded-[4px] border border-border/20 px-4 py-2.5 text-sm text-foreground/80 transition-colors hover:bg-surface-2 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
           >
-            <Instagram className="h-4 w-4" aria-hidden="true" />
+            <Image
+              src="/vectors/instagram.svg"
+              alt=""
+              width={16}
+              height={16}
+              aria-hidden="true"
+              className="h-4 w-4 shrink-0"
+            />
             <span>{SALON_INFO.instagramHandle}</span>
           </a>
         </div>
