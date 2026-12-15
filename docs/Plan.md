@@ -231,10 +231,10 @@ Tim čine dva člana sa jasno odvojenim domenima odgovornosti kako bi se izbegli
 
 - **Cilj:** Omogućiti kompletan MVP tok kupovine i upravljanje katalogom i porudžbinama.
 - **Zadaci `@clan1`:**
-  - [ ] Implementacija server-side kalkulatora cena (`src/lib/pricing/calculator.ts`) i mock payment gateway-a (`src/lib/payments/mockGateway.ts`).
-  - [ ] Izrada API ruta `/api/coupons/validate`, `/api/checkout`, `/api/checkout/simulate`, kao i admin API ruta `/api/admin/products`, `/api/admin/products/[id]` (uključujući `DELETE` za `admin` ulogu) i `/api/admin/orders/[id]/status`.
-  - [ ] Izrada stranica korisničkog naloga (`/nalog`, `/nalog/porudzbine`, `/nalog/porudzbine/[id]`, `/nalog/lista-zelja`).
-  - [ ] Izrada Admin/Staff stranica za upravljanje porudžbinama (`/admin/porudzbine`), proizvodima (`/admin/proizvodi`), kategorijama, recenzijama, kuponima i korisnicima.
+  - [x] Implementacija server-side kalkulatora cena (`src/lib/pricing/calculator.ts`) i mock payment gateway-a (`src/lib/payments/mockGateway.ts`).
+  - [x] Izrada API ruta `/api/coupons/validate`, `/api/checkout`, `/api/checkout/simulate`, kao i admin API ruta `/api/admin/products`, `/api/admin/products/[id]` (uključujući `DELETE` za `admin` ulogu) i `/api/admin/orders/[id]/status`.
+  - [x] Izrada stranica korisničkog naloga (`/nalog`, `/nalog/porudzbine`, `/nalog/porudzbine/[id]`, `/nalog/lista-zelja`).
+  - [x] Izrada Admin/Staff stranica za upravljanje porudžbinama (`/admin/porudzbine`), proizvodima (`/admin/proizvodi`), kategorijama, recenzijama, kuponima i korisnicima.
 - **Zadaci `@clan2`:**
   - [ ] Implementacija Zustand prodavnice korpe (`src/hooks/useCart.ts`) sa praćenjem izvora dodavanja (`added_via`: `direct`, `upsell`, `cross_sell`).
   - [ ] Izrada stranice `/korpa` (`CartItemRow`, `CartSummary`, `CouponForm`, `EmptyCart`).
