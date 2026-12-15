@@ -224,8 +224,8 @@ Tim čine dva člana sa jasno odvojenim domenima odgovornosti kako bi se izbegli
   - [x] Izrada data sloja (`src/lib/data/{products,reviews}.ts`) i API ruta `/api/products/search`, `/api/wishlist`, `/api/reviews`.
   - [x] Pisanje i pokretanje seed skripte (`scripts/seed.ts`) za 5 testnih korisnika, 3 kategorije, 6 proizvoda sa Upsell/Cross-sell vezama i 4 kupona.
 - **Zadaci `@clan2`:**
-  - [ ] Izrada svih 8 sekcija Landing page-a (`/`) tačnim redosledom iz `PRD.md` (`Navbar` + `MobileMenu`, `Hero`, `WorkGallery`, `PricingGrid`, `NewsletterBanner`, `AboutSection`, `AppPromoSection`, `Footer`).
-  - [ ] Izrada kataloga (`/proizvodi` i `/kategorija/[slug]`) sa `SearchBar` komponentom (debounce ~250 ms, pretraga bez dijakritika) i `FilterSidebar` komponentom (URL sinhronizacija + mobilni drawer).
+  - [x] Izrada svih 8 sekcija Landing page-a (`/`) tačnim redosledom iz `PRD.md` (`Navbar` + `MobileMenu`, `Hero`, `WorkGallery`, `PricingGrid`, `NewsletterBanner`, `AboutSection`, `AppPromoSection`, `Footer`).
+  - [x] Izrada kataloga (`/proizvodi` i `/kategorija/[slug]`) sa `SearchBar` komponentom (debounce ~250 ms, pretraga bez dijakritika) i `FilterSidebar` komponentom (URL sinhronizacija + mobilni drawer).
   - [ ] Izrada stranice detalja proizvoda (`/proizvodi/[slug]`) sa galerijom, `UpsellBlock` („Nadogradi“), `CrossSellBlock` („Dopuni“), listom i formom za recenzije, dugmetom za listu želja i social share dugmadima.
 
 ### Faza 3: Korpa, Checkout, simulacija plaćanja i Admin CRUD

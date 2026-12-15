@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, Geist } from "next/font/google";
 import "./globals.css";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
 
 const bricolage = Bricolage_Grotesque({
   subsets: ["latin", "latin-ext"],
@@ -49,8 +51,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="sr" className={`${bricolage.variable} ${geist.variable}`}>
-      <body className="min-h-screen bg-background text-foreground font-sans antialiased">
-        {children}
+      <body className="flex min-h-screen flex-col bg-background text-foreground">
+        <Navbar />
+        <main className="flex-1">{children}</main>
+        <Footer />
       </body>
     </html>
   );

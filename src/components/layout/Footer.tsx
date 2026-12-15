@@ -129,10 +129,10 @@ export function Footer() {
               className="shrink-0"
             />
 
-            <span className="mt-5 font-sans text-[18px] font-normal text-foreground transition-colors group-hover:text-foreground/80 sm:text-[20px]">
+            <span className="mt-[32px] mb-[6px] leading-[100%] font-sans text-[18px] font-normal text-foreground transition-colors group-hover:text-foreground/80">
               savicstudio
             </span>
-            <span className="mt-0.5 font-sans text-[18px] font-normal text-foreground/45">
+            <span className="font-sans leading-[100%] text-[18px] font-normal text-foreground/45">
               Instagram
             </span>
           </Link>
@@ -153,10 +153,10 @@ export function Footer() {
               className="hrink-0"
             />
 
-            <span className="mt-5 font-sans text-[18px] font-normal text-foreground transition-colors group-hover:text-foreground/80">
+            <span className="mt-[32px] mb-[6px] leading-[100%] font-sans text-[18px] font-normal text-foreground transition-colors group-hover:text-foreground/80">
               Pere Čodanovića 18
             </span>
-            <span className="mt-0.5 font-sans text-[18px] font-normal text-foreground/45">
+            <span className="font-sans leading-[100%] text-[18px] font-normal text-foreground/45">
               {SALON_INFO.city}
             </span>
           </Link>
