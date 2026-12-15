@@ -226,7 +226,7 @@ Tim čine dva člana sa jasno odvojenim domenima odgovornosti kako bi se izbegli
 - **Zadaci `@clan2`:**
   - [x] Izrada svih 8 sekcija Landing page-a (`/`) tačnim redosledom iz `PRD.md` (`Navbar` + `MobileMenu`, `Hero`, `WorkGallery`, `PricingGrid`, `NewsletterBanner`, `AboutSection`, `AppPromoSection`, `Footer`).
   - [x] Izrada kataloga (`/proizvodi` i `/kategorija/[slug]`) sa `SearchBar` komponentom (debounce ~250 ms, pretraga bez dijakritika) i `FilterSidebar` komponentom (URL sinhronizacija + mobilni drawer).
-  - [ ] Izrada stranice detalja proizvoda (`/proizvodi/[slug]`) sa galerijom, `UpsellBlock` („Nadogradi“), `CrossSellBlock` („Dopuni“), listom i formom za recenzije, dugmetom za listu želja i social share dugmadima.
+  - [x] Izrada stranice detalja proizvoda (`/proizvodi/[slug]`) sa galerijom, `UpsellBlock` („Nadogradi“), `CrossSellBlock` („Dopuni“), listom i formom za recenzije, dugmetom za listu želja i social share dugmadima.
 
 ### Faza 3: Korpa, Checkout, simulacija plaćanja i Admin CRUD
 
@@ -283,4 +283,3 @@ Pre konačne predaje projekta na Moodle platformu, potrebno je proveriti i prilo
   - [ ] Aktivni Botpress chatbot u razgovoru sa korisnikom (prikaz odgovora na pitanja o uslugama/aplikaciji/preparatima).
   - [ ] Brevo kontrolna tabla sa upisanim kontaktima po segmentima i prikaz HTML newsletter šablona (`emails/newsletter-base.html`).
   - [ ] Google Lighthouse / PageSpeed Insights izveštaj sa ostvarenim ciljnim ocenama.
-    > > > > > > > f9e882833cc1364ebf231c33ad320c0ba64be89a
