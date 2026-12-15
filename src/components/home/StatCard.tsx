@@ -40,9 +40,7 @@ export function StatCard({
         {showPlus && <span className="ml-0.5 text-[48px] text-star">+</span>}
       </p>
 
-      <p className="mt-1.5 font-sans text-[20px] font-normal text-foreground/60">
-        {label}
-      </p>
+      <p className="mt-1.5 font-sans text-[20px] text-foreground/60">{label}</p>
     </div>
   );
 }

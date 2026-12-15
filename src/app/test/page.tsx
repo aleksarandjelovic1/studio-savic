@@ -4,6 +4,7 @@ import { PricingGrid } from "@/components/home/PricingGrid";
 import { NewsletterBanner } from "@/components/home/NewsletterBanner";
 import { AboutSection } from "@/components/home/AboutSection";
 import { AppPromoSection } from "@/components/home/AppPromoSection";
+import { Footer } from "@/components/layout/Footer";
 
 export default function HomePage() {
   return (
@@ -14,6 +15,7 @@ export default function HomePage() {
       <NewsletterBanner />
       <AboutSection />
       <AppPromoSection />
+      <Footer />
     </>
   );
 }

@@ -122,7 +122,7 @@ export function PricingGrid() {
             Cenovnik
           </h2>
 
-          <p className="mt-1 max-w-[480px] font-display leading-relaxed text-foreground/80">
+          <p className="mt-1 max-w-[480px] font-sans leading-relaxed text-foreground/80">
             Bez skrivenih troškova i gubljenja vremena. Izaberi uslugu koja ti
             odgovara, pronađi i rezerviši svoj termin u našoj aplikaciji.
           </p>

@@ -30,7 +30,7 @@ export function TestimonialCard({
         {/* Glavni tekst recenzije u Bricolage Grotesque */}
         <blockquote
           className={cn(
-            "font-display text-[20px] font-medium leading-[1.35] text-foreground mb-[24px]",
+            "font-display text-[20px] font-normal leading-[1.35] text-foreground mb-[24px]",
             className,
           )}
         >

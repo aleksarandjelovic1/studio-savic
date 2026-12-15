@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+
 # Plan implementacije, podela rada i predaja — Savić Studio (`docs/Plan.md`)
 
 Ovaj dokument definiše fazni plan razvoja veb portala **Savić Studio**, podelu vlasništva nad kodom između dva člana tima, Git/PR pravila rada i čeklistu dokaza za predaju na Moodle u okviru predmeta _Internet marketing i društveni mediji_ (rok: **27.12.2026.**). U slučaju neslaganja sa `DB.md`, `Tech.md` ili `PRD.md`, prednost imaju navedeni dokumenti.
@@ -76,10 +77,10 @@ Tim čine dva člana sa jasno odvojenim domenima odgovornosti kako bi se izbegli
 
 - **Cilj:** Kompletirati javni deo sajta, pretragu/filtriranje, stranicu proizvoda i prijavu korisnika.
 - **Zadaci `@clan1`:**
-  - [ ] Implementacija `src/proxy.ts` i server guard funkcija (`requireUser`, `requireRole`).
-  - [ ] Izrada stranica za autentifikaciju (`/prijava`, `/registracija`, `/auth/callback`) sa podrškom za Email/Password i Google OAuth.
-  - [ ] Izrada data sloja (`src/lib/data/{products,reviews}.ts`) i API ruta `/api/products/search`, `/api/wishlist`, `/api/reviews`.
-  - [ ] Pisanje i pokretanje seed skripte (`scripts/seed.ts`) za 5 testnih korisnika, 3 kategorije, 6 proizvoda sa Upsell/Cross-sell vezama i 4 kupona.
+  - [x] Implementacija `src/proxy.ts` i server guard funkcija (`requireUser`, `requireRole`).
+  - [x] Izrada stranica za autentifikaciju (`/prijava`, `/registracija`, `/auth/callback`) sa podrškom za Email/Password i Google OAuth.
+  - [x] Izrada data sloja (`src/lib/data/{products,reviews}.ts`) i API ruta `/api/products/search`, `/api/wishlist`, `/api/reviews`.
+  - [x] Pisanje i pokretanje seed skripte (`scripts/seed.ts`) za 5 testnih korisnika, 3 kategorije, 6 proizvoda sa Upsell/Cross-sell vezama i 4 kupona.
 - **Zadaci `@clan2`:**
   - [ ] Izrada svih 8 sekcija Landing page-a (`/`) tačnim redosledom iz `PRD.md` (`Navbar` + `MobileMenu`, `Hero`, `WorkGallery`, `PricingGrid`, `NewsletterBanner`, `AboutSection`, `AppPromoSection`, `Footer`).
   - [ ] Izrada kataloga (`/proizvodi` i `/kategorija/[slug]`) sa `SearchBar` komponentom (debounce ~250 ms, pretraga bez dijakritika) i `FilterSidebar` komponentom (URL sinhronizacija + mobilni drawer).
@@ -89,10 +90,10 @@ Tim čine dva člana sa jasno odvojenim domenima odgovornosti kako bi se izbegli
 
 - **Cilj:** Omogućiti kompletan MVP tok kupovine i upravljanje katalogom i porudžbinama.
 - **Zadaci `@clan1`:**
-  - [ ] Implementacija server-side kalkulatora cena (`src/lib/pricing/calculator.ts`) i mock payment gateway-a (`src/lib/payments/mockGateway.ts`).
-  - [ ] Izrada API ruta `/api/coupons/validate`, `/api/checkout`, `/api/checkout/simulate`, kao i admin API ruta `/api/admin/products`, `/api/admin/products/[id]` (uključujući `DELETE` za `admin` ulogu) i `/api/admin/orders/[id]/status`.
-  - [ ] Izrada stranica korisničkog naloga (`/nalog`, `/nalog/porudzbine`, `/nalog/porudzbine/[id]`, `/nalog/lista-zelja`).
-  - [ ] Izrada Admin/Staff stranica za upravljanje porudžbinama (`/admin/porudzbine`), proizvodima (`/admin/proizvodi`), kategorijama, recenzijama, kuponima i korisnicima.
+  - [x] Implementacija server-side kalkulatora cena (`src/lib/pricing/calculator.ts`) i mock payment gateway-a (`src/lib/payments/mockGateway.ts`).
+  - [x] Izrada API ruta `/api/coupons/validate`, `/api/checkout`, `/api/checkout/simulate`, kao i admin API ruta `/api/admin/products`, `/api/admin/products/[id]` (uključujući `DELETE` za `admin` ulogu) i `/api/admin/orders/[id]/status`.
+  - [x] Izrada stranica korisničkog naloga (`/nalog`, `/nalog/porudzbine`, `/nalog/porudzbine/[id]`, `/nalog/lista-zelja`).
+  - [x] Izrada Admin/Staff stranica za upravljanje porudžbinama (`/admin/porudzbine`), proizvodima (`/admin/proizvodi`), kategorijama, recenzijama, kuponima i korisnicima.
 - **Zadaci `@clan2`:**
   - [ ] Implementacija Zustand prodavnice korpe (`src/hooks/useCart.ts`) sa praćenjem izvora dodavanja (`added_via`: `direct`, `upsell`, `cross_sell`).
   - [ ] Izrada stranice `/korpa` (`CartItemRow`, `CartSummary`, `CouponForm`, `EmptyCart`).
@@ -139,8 +140,8 @@ Pre konačne predaje projekta na Moodle platformu, potrebno je proveriti i prilo
   - [ ] Admin upravljanje proizvodima (prikaz opcije brisanja za `admin` ulogu).
   - [ ] Aktivni Botpress chatbot u razgovoru sa korisnikom (prikaz odgovora na pitanja o uslugama/aplikaciji/preparatima).
   - [ ] Brevo kontrolna tabla sa upisanim kontaktima po segmentima i prikaz HTML newsletter šablona (`emails/newsletter-base.html`).
-  - [ ] Google Lighthouse / PageSpeed Insights izveštaj sa ostvarenim ciljnim ocenama.
-=======
+  - [ ] # Google Lighthouse / PageSpeed Insights izveštaj sa ostvarenim ciljnim ocenama.
+
 # Plan implementacije, podela rada i predaja — Savić Studio (`docs/Plan.md`)
 
 Ovaj dokument definiše fazni plan razvoja veb portala **Savić Studio**, podelu vlasništva nad kodom između dva člana tima, Git/PR pravila rada i čeklistu dokaza za predaju na Moodle u okviru predmeta _Internet marketing i društveni mediji_ (rok: **27.12.2026.**). U slučaju neslaganja sa `DB.md`, `Tech.md` ili `PRD.md`, prednost imaju navedeni dokumenti.
@@ -282,4 +283,4 @@ Pre konačne predaje projekta na Moodle platformu, potrebno je proveriti i prilo
   - [ ] Aktivni Botpress chatbot u razgovoru sa korisnikom (prikaz odgovora na pitanja o uslugama/aplikaciji/preparatima).
   - [ ] Brevo kontrolna tabla sa upisanim kontaktima po segmentima i prikaz HTML newsletter šablona (`emails/newsletter-base.html`).
   - [ ] Google Lighthouse / PageSpeed Insights izveštaj sa ostvarenim ciljnim ocenama.
->>>>>>> f9e882833cc1364ebf231c33ad320c0ba64be89a
+    > > > > > > > f9e882833cc1364ebf231c33ad320c0ba64be89a
