@@ -239,7 +239,7 @@ Tim čine dva člana sa jasno odvojenim domenima odgovornosti kako bi se izbegli
 - **Zadaci `@clan2`:**
   - [x] Implementacija Zustand prodavnice korpe (`src/hooks/useCart.ts`) sa praćenjem izvora dodavanja (`added_via`: `direct`, `upsell`, `cross_sell`).
   - [x] Izrada stranice `/korpa` (`CartItemRow`, `CartSummary`, `CouponForm`, `EmptyCart`).
-  - [ ] Izrada UI stranica za tok kupovine (`/checkout`, `/checkout/placanje/[id]` sa ekranom simulacije plaćanja karticom, `/checkout/uspeh`, `/checkout/otkazano`).
+  - [x] Izrada UI stranica za tok kupovine (`/checkout`, `/checkout/placanje/[id]` sa ekranom simulacije plaćanja karticom, `/checkout/uspeh`, `/checkout/otkazano`).
 
 ### Faza 4: Admin analitika, SEO, Botpress chatbot i Brevo newsletter
 
