@@ -249,7 +249,7 @@ Tim čine dva člana sa jasno odvojenim domenima odgovornosti kako bi se izbegli
   - [ ] Izrada server upita za agregaciju prodaje (`src/lib/data/orders.ts`) i Recharts komponenti na `/admin` (`KpiCards`, `RevenueChart`, `TopProductsChart`, `OrderStatusChart`, pregled prihoda po `added_via`).
   - [ ] Izrada stranice `/admin/newsletter` za pregled pretplatnika i statusa sinhronizacije sa Brevo servisom.
 - **Zadaci `@clan2`:**
-  - [ ] Integracija Brevo API-ja (`/api/newsletter`), stranice za odjavu (`/newsletter/odjava`) i izrada responzivnog HTML email šablona (`emails/newsletter-base.html`).
+  - [x] Integracija Brevo API-ja (`/api/newsletter`), stranice za odjavu (`/newsletter/odjava`) i izrada responzivnog HTML email šablona (`emails/newsletter-base.html`).
   - [ ] Integracija Botpress webchat skripte (`src/components/chat/BotpressWidget.tsx` sa `strategy="lazyOnload"`, sakrivene na `/admin`) i podešavanje scenarija u Botpress studiju (6 osnovnih pitanja + 7 potpitanja + fallback ka `@savicstudio`).
   - [ ] Implementacija SEO metapodataka (`generateMetadata`), JSON-LD šema (`HairSalon`, `Product`, `ItemList`, `BreadcrumbList`), `src/app/sitemap.ts` i `src/app/robots.ts`.
 

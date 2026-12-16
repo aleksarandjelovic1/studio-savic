@@ -73,7 +73,7 @@ export function Navbar() {
               <Link
                 href="/korpa"
                 aria-label={cartAriaLabel}
-                className="relative inline-flex h-11 w-11 items-center justify-center rounded-[4px] border border-border/20 bg-surface text-foreground transition-colors hover:bg-surface-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+                className="relative inline-flex h-[48px] w-[48px] items-center justify-center rounded-[4px] text-foreground transition-colors hover:bg-surface-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
               >
                 <ShoppingBag className="h-5 w-5" aria-hidden="true" />
                 {cartCount > 0 && (
