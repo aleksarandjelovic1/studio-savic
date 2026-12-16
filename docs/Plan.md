@@ -251,7 +251,7 @@ Tim čine dva člana sa jasno odvojenim domenima odgovornosti kako bi se izbegli
 - **Zadaci `@clan2`:**
   - [x] Integracija Brevo API-ja (`/api/newsletter`), stranice za odjavu (`/newsletter/odjava`) i izrada responzivnog HTML email šablona (`emails/newsletter-base.html`).
   - [x] Integracija Botpress webchat skripte (`src/components/chat/BotpressWidget.tsx` sa `strategy="lazyOnload"`, sakrivene na `/admin`) i podešavanje scenarija u Botpress studiju (6 osnovnih pitanja + 7 potpitanja + fallback ka `@savicstudio`).
-  - [ ] Implementacija SEO metapodataka (`generateMetadata`), JSON-LD šema (`HairSalon`, `Product`, `ItemList`, `BreadcrumbList`), `src/app/sitemap.ts` i `src/app/robots.ts`.
+  - [x] Implementacija SEO metapodataka (`generateMetadata`), JSON-LD šema (`HairSalon`, `Product`, `ItemList`, `BreadcrumbList`), `src/app/sitemap.ts` i `src/app/robots.ts`.
 
 ### Faza 5: Responzivno testiranje, Lighthouse optimizacija i priprema dokaza
 
