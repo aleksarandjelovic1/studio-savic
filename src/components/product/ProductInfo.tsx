@@ -4,6 +4,7 @@ import * as React from "react";
 import Link from "next/link";
 import { Minus, Plus, ShoppingBag, Star } from "lucide-react";
 import { Badge, Button, useToast } from "@/components/ui";
+import { useCart } from "@/hooks/useCart";
 import type { ProductWithCategory } from "@/lib/data/products";
 import { cn, formatPriceRSD } from "@/lib/utils/format";
 import { ShareButtons } from "./ShareButtons";
@@ -31,6 +32,7 @@ export function ProductInfo({
   className,
 }: ProductInfoProps) {
   const { toast } = useToast();
+  const addItem = useCart((state) => state.addItem);
   const [quantity, setQuantity] = React.useState<number>(1);
 
   const isOutOfStock = product.stock <= 0;
@@ -63,6 +65,12 @@ export function ProductInfo({
 
   const handleAddToCart = () => {
     if (isOutOfStock) return;
+
+    addItem({
+      product,
+      quantity,
+      addedVia: "direct",
+    });
 
     onAddToCart?.({
       product,

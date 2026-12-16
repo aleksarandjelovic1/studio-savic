@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PlusCircle, ShoppingBag, Star } from "lucide-react";
 import { Badge, Button, useToast } from "@/components/ui";
+import { useCart } from "@/hooks/useCart";
 import type { ProductRow } from "@/lib/data/products";
 import { cn, formatPriceRSD } from "@/lib/utils/format";
 
@@ -39,6 +40,7 @@ export function CrossSellBlock({
   className,
 }: CrossSellBlockProps) {
   const { toast } = useToast();
+  const addItem = useCart((state) => state.addItem);
   const [failedImages, setFailedImages] = React.useState<
     Record<string, boolean>
   >({});
@@ -58,6 +60,12 @@ export function CrossSellBlock({
     if (item.stock <= 0) return;
 
     const effectivePrice = getEffectivePrice(item);
+
+    addItem({
+      product: item,
+      quantity: 1,
+      addedVia: "cross_sell",
+    });
 
     onAddToCart?.({
       product: item,

@@ -3,10 +3,11 @@
 import * as React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Menu, Scissors } from "lucide-react";
+import { Menu, ShoppingBag } from "lucide-react";
 import { Container } from "./Container";
 import { MobileMenu, type NavItem } from "./MobileMenu";
 import { Button } from "@/components/ui";
+import { useCart } from "@/hooks/useCart";
 import { SALON_INFO } from "@/lib/content/salon";
 
 const NAV_ITEMS: NavItem[] = [
@@ -18,6 +19,15 @@ const NAV_ITEMS: NavItem[] = [
 
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
+  const items = useCart((state) => state.items);
+  const hasHydrated = useCart((state) => state.hasHydrated);
+
+  const cartCount = hasHydrated
+    ? items.reduce((sum, item) => sum + item.quantity, 0)
+    : 0;
+
+  const cartAriaLabel =
+    cartCount > 0 ? `Korpa (${cartCount} artikala)` : "Korpa";
 
   return (
     <>
@@ -58,8 +68,24 @@ export function Navbar() {
               ))}
             </nav>
 
-            {/* 3. Desna celina (1/3 širine na desktopu): CTA dugme + mobilni okidač */}
+            {/* 3. Desna celina (1/3 širine na desktopu): Korpa + CTA dugme + mobilni okidač */}
             <div className="flex items-center justify-end gap-3 lg:w-1/3">
+              <Link
+                href="/korpa"
+                aria-label={cartAriaLabel}
+                className="relative inline-flex h-11 w-11 items-center justify-center rounded-[4px] border border-border/20 bg-surface text-foreground transition-colors hover:bg-surface-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+              >
+                <ShoppingBag className="h-5 w-5" aria-hidden="true" />
+                {cartCount > 0 && (
+                  <span
+                    aria-hidden="true"
+                    className="absolute -top-1.5 -right-1.5 inline-flex h-5 min-w-5 items-center justify-center rounded-[4px] bg-brand px-1 text-xs font-semibold text-foreground"
+                  >
+                    {cartCount > 99 ? "99+" : cartCount}
+                  </span>
+                )}
+              </Link>
+
               <Link
                 href="/#preuzmi-aplikaciju"
                 className="hidden sm:inline-flex rounded-[4px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
@@ -72,7 +98,8 @@ export function Navbar() {
                       src="/vectors/button-icon.svg"
                       width={24}
                       height={24}
-                      alt="Scissors"
+                      alt=""
+                      aria-hidden="true"
                     />
                   }
                 >
@@ -85,7 +112,7 @@ export function Navbar() {
                 onClick={() => setMobileMenuOpen(true)}
                 aria-label="Otvori navigacioni meni"
                 aria-expanded={mobileMenuOpen}
-                className="inline-flex h-11 w-11 items-center justify-center rounded-[4px] border border-border/20 bg-surface text-foreground transition-colors hover:bg-surface-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand lg:hidden cursor-pointer"
+                className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-[4px] border border-border/20 bg-surface text-foreground transition-colors hover:bg-surface-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand lg:hidden"
               >
                 <Menu className="h-5 w-5" aria-hidden="true" />
               </button>
@@ -98,6 +125,7 @@ export function Navbar() {
         open={mobileMenuOpen}
         onClose={() => setMobileMenuOpen(false)}
         navItems={NAV_ITEMS}
+        cartCount={cartCount}
       />
     </>
   );

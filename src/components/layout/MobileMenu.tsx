@@ -3,9 +3,10 @@
 import * as React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Scissors, ShoppingBag } from "lucide-react";
+import { Scissors, ShoppingBag, Store } from "lucide-react";
 import { Drawer, Button } from "@/components/ui";
 import { SALON_INFO } from "@/lib/content/salon";
+import { cn } from "@/lib/utils/format";
 
 export interface NavItem {
   label: string;
@@ -16,9 +17,15 @@ export interface MobileMenuProps {
   open: boolean;
   onClose: () => void;
   navItems: NavItem[];
+  cartCount?: number;
 }
 
-export function MobileMenu({ open, onClose, navItems }: MobileMenuProps) {
+export function MobileMenu({
+  open,
+  onClose,
+  navItems,
+  cartCount = 0,
+}: MobileMenuProps) {
   return (
     <Drawer
       open={open}
@@ -45,13 +52,38 @@ export function MobileMenu({ open, onClose, navItems }: MobileMenuProps) {
             onClick={onClose}
             className="mt-2 flex items-center gap-2.5 rounded-[4px] border border-border/15 bg-surface-2/60 px-3 py-3 text-base font-normal text-foreground transition-colors hover:bg-surface-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
           >
-            <ShoppingBag className="h-4 w-4 text-star" aria-hidden="true" />
+            <Store className="h-4 w-4 text-star" aria-hidden="true" />
             <span>Preparati (Webshop)</span>
+          </Link>
+
+          <Link
+            href="/korpa"
+            onClick={onClose}
+            className="mt-1.5 flex items-center justify-between rounded-[4px] border border-border/15 bg-surface-2/60 px-3 py-3 text-base font-normal text-foreground transition-colors hover:bg-surface-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+          >
+            <span className="flex items-center gap-2.5">
+              <ShoppingBag
+                className="h-4 w-4 text-foreground/80"
+                aria-hidden="true"
+              />
+              <span>Korpa</span>
+            </span>
+
+            <span
+              className={cn(
+                "inline-flex h-5 min-w-5 items-center justify-center rounded-[4px] px-1.5 text-xs font-semibold",
+                cartCount > 0
+                  ? "bg-brand text-foreground"
+                  : "border border-border/20 bg-surface text-foreground/75",
+              )}
+            >
+              {cartCount > 99 ? "99+" : cartCount}
+            </span>
           </Link>
         </nav>
 
         <div className="flex flex-col gap-4 border-t border-border/15 pt-5">
-          <a href="#preuzmi-aplikaciju" onClick={onClose} className="w-full">
+          <a href="/#preuzmi-aplikaciju" onClick={onClose} className="w-full">
             <Button
               variant="primary"
               size="md"
